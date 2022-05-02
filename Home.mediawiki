@@ -9,3 +9,6 @@ But they're a bit obtuse, so this wiki serves to explain them.
 * [https://github.com/PuppyPi/pdfmonkey PDF Monkey] — The primary tool used in this project!
 * [[Stages]] — The stages of semanticization used here (usually Stage 0, 1, and 2)
 * [[Formats]] — The formats used.
+* Processes — The processes used.  There are only two:
+** [[Full Process]]
+** [[Basics Process]]
