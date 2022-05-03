@@ -4,6 +4,8 @@ In this process, [[Stages|Stage]] 0 is the pure complete raw output from PDF Mon
 
 In this process, the user selects the table in question with PDF Monkey, and simply pastes the extracted contents into the file with the same ID as the table (table ID being eg, "A-6" and table name being "Video Class-Specific VS Interface Descriptor Subtypes")
 
+Note that, unlike the indented syntax used in [[Basics Process]], [[Escaping]] must be used for all text here, not just the single-line text.  This is usually only a problem for multiline text since humans seem to rarely put double quotes in single-line cells for various reasons! But the Full Process can in fact be used for multiline text! It's just not very reliable (at the moment..that may change as software tools like PDF Monkey / Tabula improve, though!).  An example of the Full Process used for multiline text is our semanticization of Table 4-3 (see [[Escaping]] for a discussion of it)
+
 Here's a screenshot sequence!
 
 [https://raw.githubusercontent.com/PuppyPi/semanticization-usb-uvc/main/wiki-files/per-page/Full%20Process/Screenshot%20from%202022-05-03%2018-53-26.png 1st]
