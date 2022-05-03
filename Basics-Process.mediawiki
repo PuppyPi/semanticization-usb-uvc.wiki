@@ -1,0 +1,12 @@
+This is like the [[Full Process]] except that PDF Monkey / Tabula currently struggles quite a bit with multiline text, often confusing separate lines for separate rows!  So the presence of lots of multiline text can make a different process more reliable and easier.
+
+Here, only the columns up to the rightmost one with the multiline text are copied with PDF Monkey.  (If it's not the rightmost one or leftmost one with the multiline text, we're hosed and need a third process XD')
+
+After that, we manually copy each cell of multiline text from the PDF (using either the "x" drag mode of PDF Monkey, or a normal PDF reader), and paste it after the appropriate row, indented.
+
+Note that there's a quirk to this!  What if the multiline text itself is broken across PDF page breaks!?  That issue is the reason why we do the manual copying of multiline text at the same time as merging tables across page breaks, that is, both in [[Stages|Stage 1]].
+
+
+
+==Two-Table Basics==
+This is the same as normal Basics except acknowledging that UVC Controls (most of Chapter 4's tables) are actually two tables confusingly juxtaposed to look like one table.  We call the first part "a" and the second part "b", and this will be represented in Stage 2, but they'll be juxtaposed in the files of Stage 1.
