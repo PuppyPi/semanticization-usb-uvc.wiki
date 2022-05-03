@@ -10,3 +10,13 @@ Note that there's a quirk to this!  What if the multiline text itself is broken 
 
 ==Two-Table Basics==
 This is the same as normal Basics except acknowledging that UVC Controls (most of Chapter 4's tables) are actually two tables confusingly juxtaposed to look like one table.  We call the first part "a" and the second part "b", and this will be represented in Stage 2, but they'll be juxtaposed in the files of Stage 1.
+
+* a's contents:
+** "Control Selector", then the actual Control Selector
+** "Mandatory Requests", then the actual list of requests (conceptually a single line)
+** "wLength", then the wLength value (a non-negative integer number of bytes)
+
+* b's contents: a normal binary format table with a header row and field rows after it :>
+<br/>
+
+And note that it's possible for either one to have a page break in it!  Like the "a" part being broken in Table 4-63.
