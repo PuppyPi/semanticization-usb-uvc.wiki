@@ -1,8 +1,9 @@
 The syntax is simple:
 
-A "+" bullet means that step is undone,<br/>
-A "." bullet means that step is done.
+* A "+" bullet means that step is undone.
+* A "." bullet means that step is done.
+* A "x" bullet means that step was unnecessary.
 
 This way we can track out progress :>
 
-Also,directory names starting with "@" reliably indicate part or all of their contents is under-construction, and the lack of them indicate full completion :>
+Also, directory names starting with "@" reliably indicate part or all of their contents is under-construction, and the lack of them indicate full completion :>
