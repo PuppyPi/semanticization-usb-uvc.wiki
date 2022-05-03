@@ -3,6 +3,6 @@ Typos are things which would be valid, but we as humans stylistically disagree w
 
 An example of an error would be a spacebar in a constant name, like "EXTERNAL_ VENDOR_SPECIFIC" which should be "EXTERNAL_VENDOR_SPECIFIC"
 
-An example of a typo would be misspelling a word in the human-readable description/documentation (which is kept in the semantic form ([[Stages|Stage 2 data]]), but only for [[Uses|tools]] to spit back out again for humans as the description/documentation of a constant or field, not actually used by any code (eg, code generators automatically making Javadoc).)
+An example of a typo would be misspelling a word in the human-readable description/documentation (which is kept in the semantic form ([[Stages|Stage 2 data]]), but only for [https://github.com/PuppyPi/semanticization/wiki/Uses tools] to spit back out again for humans as the description/documentation of a constant or field, not actually used by any code (eg, code generators automatically making Javadoc).)
 
 Errors should be fixed before Stage 2, Typos and corrections and errata and other stylistic disagreements are entirely the difference between Stage 2 and 3!  (except for stylistic things that are necessary because the source material used [https://en.wikipedia.org/wiki/Rich_text Rich Text] with, say, superscripts or subscripts, which can't be represented unambiguously in plaintext)
