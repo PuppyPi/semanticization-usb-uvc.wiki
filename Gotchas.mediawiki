@@ -4,7 +4,7 @@ Some things you might not expect!
 ** If you clip the edges of the header row, it often leaves it out!  An example that's kept in the data (since [[Stages|Stage 0]] of [[Basics Process|Basics]] isn't considered important to do perfectly) is Chapter 3/Basics/3-19 part 0, Color Matching Descriptor, where it got "","Field","Size","Value" instead of "Offset","Field","Size","Value"
 ** Subtables!! (Table 4-6, Dear God XD) The curator[s] (people who know what the final semantic output needs to be) should handle these specially ^^'
 ** You can always add blank lines between rows (in our file format syntax), so sometimes it's helpful to do that to ensure no rows got merged or split.
-
+<br/>
 * Gotchas that are fine to leave to whoever does the 1→2 conversion (since the people who do the above can be less invested/techy/"domain experts"/etc. than this person, who is/are the curator at whom the buck stops for being responsible for ensuring Stage 2 and on are ''perfect'')
 ** [[Escaping]] — Not all double quotes are double quotes!  And even when they are, sometimes it matters and sometimes it doesn't!
 ** Make sure the important rich text is preserved; namely superscripts (using caret; eg, 2^(bInterval-1)) and subscripts (using square brackets; eg, L[ocular]), since in the UVC spec, italics and bold are only used in ways that are so consistent they could be automatically added back in, and yet are so consistent and obvious they aren't really necessary for programmers XD
