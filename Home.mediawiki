@@ -13,3 +13,5 @@ But they're a bit obtuse, so this wiki serves to explain them.
 ** [[Full Process]]
 ** [[Basics Process]]
 ** Manual Process — when PDF Monkey just really doesn't work and you do it manually.  What's committed to the repository starts at Stage 2; everything before that is your own custom process.
+* [[Todo files]]
+* [[Gotchas]]
