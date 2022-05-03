@@ -6,4 +6,5 @@ The syntax is simple:
 * A "." bullet means that step is done.
 * A "x" bullet means that step was unnecessary/inapplicable.
 
+
 Also, directory names starting with "@" reliably indicate part or all of their contents is under-construction, and the lack of them reliably indicates full completion :>
