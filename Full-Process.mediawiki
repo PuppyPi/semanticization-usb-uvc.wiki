@@ -1,0 +1,17 @@
+The "Full" process is simply just using PDF Monkey fully the first time, the way it was meant to be used.
+
+In this process, [[Stages|Stage]] 0 is the pure complete raw output from PDF Monkey, and all stages after that pull purely from the stage before, never touching the original PDF save for getting table names (though double-checking with it sometimes to make sure everything's right.  After all, there's no way to write superscripts and subscripts in plain text :sweat_smile: )
+
+In this process, the user selects the table in question with PDF Monkey, and simply pastes the extracted contents into the file with the same ID as the table (table ID being eg, "A-6" and table name being "Video Class-Specific VS Interface Descriptor Subtypes")
+
+Here's a screenshot sequence!
+
+[https://raw.githubusercontent.com/PuppyPi/semanticization-usb-uvc/main/wiki-files/per-page/Full%20Process/Screenshot%20from%202022-05-03%2018-53-26.png 1st]
+
+[https://raw.githubusercontent.com/PuppyPi/semanticization-usb-uvc/main/wiki-files/per-page/Full%20Process/Screenshot%20from%202022-05-03%2018-53-46.png 2nd] — Selecting the table by holding down "t" and dragging the rectangle.
+
+[https://raw.githubusercontent.com/PuppyPi/semanticization-usb-uvc/main/wiki-files/per-page/Full%20Process/Screenshot%20from%202022-05-03%2018-54-42.png 3rd] — Pasting the almost-CSV output of PDF Monkey that it stores in the clipboard into the appropriately-named file in the appropriate directory.
+
+[https://raw.githubusercontent.com/PuppyPi/semanticization-usb-uvc/main/wiki-files/per-page/Full%20Process/Screenshot%20from%202022-05-03%2018-55-18.png 4th] — Selecting again for the next part of the table that was broken across two PDF pages.
+
+[https://raw.githubusercontent.com/PuppyPi/semanticization-usb-uvc/main/wiki-files/per-page/Full%20Process/Screenshot%20from%202022-05-03%2018-55-36.png 5th] — Pasting the second part into the appropriate file.
