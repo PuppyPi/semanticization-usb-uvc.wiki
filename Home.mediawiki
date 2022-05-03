@@ -1,8 +1,8 @@
 Welcome to the semanticization-usb-uvc wiki!
 
-In the main repo files you can find the simplified process steps (which also double as the [[Todo syntax|state of progress]]!)
+In the main repo files you can find the actual input and output files alongside the simplified process steps in the [[Todo files]]
 
-But they're a bit obtuse, so this wiki serves to explain them.
+But they're extremely curt, relying on this wiki serves to explain them.
 
 ==Table of Contents (internal and external)==
 * [https://github.com/PuppyPi/semanticization Semanticization Umbrella Project] — For things common to all semanticization efforts!
