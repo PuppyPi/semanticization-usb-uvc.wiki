@@ -1,0 +1,16 @@
+The semantic output formats ([[Stages|Stage 2]]) are CSV but with these exceptions:
+
+* Empty lines are to just be ignored (there's no consistency about them)
+
+* The page numbers line is the last line and to be considered one string (commas not to be interpreted as CSV commas!)
+** It's always in the exact format ("p" integer) (", p" integer)*
+
+* The first line is always the column header names
+
+* The filenames are either (Index ", " Id ", " Name) or (Id ", " Name)
+** I think Chapter 3 is the only one that used indexes ^^'
+
+* For "Basic" final format (as opposed to "Full", "Simple", and "Manual"), the addition on this is that the last column ''may'' be given as a one-tab-indented block of text after each row
+** For rows without it (no following indented lines), treat it as an empty string
+** For files where the header row has the same number of columns/cells as the number in each subsequent row (as opposed to one more), the whole file is the normal format given above (for non-"Basic"s) and indented lines are syntax errors!
+*** Even when sister files are not this!  It can be mixed and matched when, eg, a few of the tables don't have multiline text!
