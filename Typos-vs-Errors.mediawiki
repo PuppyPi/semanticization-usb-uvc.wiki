@@ -1,7 +1,7 @@
 Errors are things which would give it a syntax error or otherwise be unusable.<br/>
 Typos are things which would be valid, but we as humans stylistically disagree with.
 
-An example of an error would be a spacebar in a constant name, like "EXTERNAL_ VENDOR_SPECIFIC" which should be "EXTERNAL_VENDOR_SPECIFIC"
+An example of an error would be a spacebar in a constant name, like "EXTERNAL_ VENDOR_SPECIFIC" which ''must'' be "EXTERNAL_VENDOR_SPECIFIC"
 
 An example of a typo would be misspelling a word in the human-readable description/documentation (which is kept in the semantic form ([[Stages|Stage 2 data]]), but only for [https://github.com/PuppyPi/semanticization/wiki/Uses tools] to spit back out again for humans as the description/documentation of a constant or field, not actually used by any code (eg, code generators automatically making Javadoc).)
 
