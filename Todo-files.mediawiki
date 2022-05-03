@@ -1,9 +1,9 @@
+Todo files ("Todo.txt") in a directory are for tracking our progress.  In order not to add stress, they will not encode any other important process information other than which steps have been done.  The steps in each folder are the same (though some will be unnecessary or inapplicable) and are explained on this wiki.  The template file "Todo template.txt" contains all the steps, and every other Todo.txt will simply be a subset of that.  You don't need to worry about wrapping your head around different processes for different folders (except where "Manual" is used, but then someone is taking personal responsibility for the entire conversion of that all the way into perfect Stage 2 format and then committing it! so no one but them needs to worry about that anyway)
+
 The syntax is simple:
 
 * A "+" bullet means that step is undone.
 * A "." bullet means that step is done.
-* A "x" bullet means that step was unnecessary.
+* A "x" bullet means that step was unnecessary/inapplicable.
 
-This way we can track out progress :>
-
-Also, directory names starting with "@" reliably indicate part or all of their contents is under-construction, and the lack of them indicate full completion :>
+Also, directory names starting with "@" reliably indicate part or all of their contents is under-construction, and the lack of them reliably indicates full completion :>
