@@ -10,5 +10,5 @@ Some things you might not expect!
 ** [[Escaping]] — Not all double quotes are double quotes!  And even when they are, sometimes it matters and sometimes it doesn't!
 ** Make sure the important rich text is preserved; namely superscripts (using caret; eg, 2^(bInterval-1)) and subscripts (using square brackets; eg, L[ocular]), since in the UVC spec, italics and bold are only used in ways that are so consistent they could be automatically added back in, and yet are so consistent and obvious they aren't really necessary for programmers XD
 ** Make sure linebreaks are consistently LF (0x0A, Unix/Internet) not CRLF (ASCII/Windows) or CR (0x0D, Mac OS Classic)!  (this can be done with a tool automatically)
-** Make sure "Description" is added back in to the header row in a [[Basics Process]]
+** Make sure "Description" (or whatever the multiline column's header is) is added back in to the header row in a [[Basics Process]]
 ** Make sure to correct all [[Typos vs Errors|errors]] in either Stage 1 or 2 but still no [[Typos vs Errors|typos]]!
