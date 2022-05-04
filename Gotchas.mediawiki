@@ -1,7 +1,7 @@
 Some things you might not expect!
 
 * Gotchas to be aware of for people who work on the Source→0 and 0→1 ([[Full Process|Full]]) or 0+Source→1 ([[Basics Process|Basics]]) conversions.
-** If you clip the edges of the header row, it often leaves it out!  An example that's kept in the data (since [[Stages|Stage 0]] of [[Basics Process|Basics]] isn't considered important to do perfectly) is Chapter 3/Basics/3-19 part 0, Color Matching Descriptor, where it got "","Field","Size","Value" instead of "Offset","Field","Size","Value"
+** If you clip the edges of the header row, it often leaves it out!  An example that's kept in the data (since [[Stages|Stage 0]] of [[Basics Process|Basics]] isn't considered important to do perfectly) is [https://github.com/PuppyPi/semanticization-usb-uvc/blob/main/Output/Chapter%203/Basics/0/3-19%20part%200%2C%20Color%20Matching%20Descriptor 3-19 part 0], where it got "","Field","Size","Value" instead of "Offset","Field","Size","Value"
 ** Subtables!! (Table 4-6, Dear God XD) The curator[s] (people who know what the final semantic output needs to be) should handle these specially ^^'
 ** You can always add blank lines between rows (in our file format syntax), so sometimes it's helpful to do that to ensure no rows got merged or split.
 ** Correcting a [[Typos vs Errors|typo]] (which should be simply noted and left to be corrected in [[Stages|Stage 3]], to preserve complete fidelity to the original source material)
