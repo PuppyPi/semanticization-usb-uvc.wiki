@@ -1,4 +1,4 @@
-The semantic output formats ([[Stages|Stage 2]]) are CSV but with these exceptions:
+The semantic output format ([[Stages|Stage 2]]) is CSV but with these exceptions:
 
 * Empty lines are to just be ignored (there's no consistency about them)
 
