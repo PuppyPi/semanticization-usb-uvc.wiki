@@ -2,7 +2,7 @@ The semantic output format ([[Stages|Stage 2]]) is CSV but with these exceptions
 
 * Empty lines are to just be ignored (there's no consistency about them)
 
-* The page numbers line is the last line and to be considered one string (commas not to be interpreted as CSV commas!)
+* The page numbers line is the last line and to be considered one string (even if there were commas in some future version)
 ** It's always in the exact format ("p" integer) for a single page or ("p" integer "-" integer) for a (doubly-inclusive!) page range
 
 * The first line is always the column header names
