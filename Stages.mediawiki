@@ -5,7 +5,7 @@ The stages usually are:
 
 * 1 — Merging things that were split across pages in the PDF (if there were any), and things which should be done simultaneously with this:
 ** Converting the PDF Monkey footer into our footer of just the page numbers (note that it's the third field in the PDF Monkey footer, just after the MD5 hash).  (Note that this is the only thing that ''always'' needs to be done in both [[Full Process|Full]] and [[Basics Process|Basics]])  The reason this needs to be done in Stage 1 is because not only is it confusing having multiple PDF Monkey footers, but in the [[Basics Process]] entire PDF pages which are just multiline text won't even have a PDF Monkey footer!! (like p144 or p170)  But their page number[s] must still be here!
-*** Example of a PDF Monkey footer:<br/><code>"UVC 1.5 Class specification.pdf","MD5:B4BF60666927B23B109549E411C99AF2","61","69.5","307.0","267.0","402.0"</code>
+*** Example of a PDF Monkey footer (which is always a single line, though the wiki may word-wrap it for the web) :<br/><code>"UVC 1.5 Class specification.pdf","MD5:B4BF60666927B23B109549E411C99AF2","61","69.5","307.0","267.0","402.0"</code>
 ** In a [[Basics Process]], this also involves copying over the multiline text that PDF Monkey (Tabula) can't do so well (which is the defining distinction of a [[Basics Process]]).
 
 * 2 — Everything else needed to put it into ''[[Format|some]]'' semantic format!  Even if it's unique to our project here :3
