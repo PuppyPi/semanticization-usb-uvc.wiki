@@ -19,4 +19,4 @@ This is the same as normal Basics except acknowledging that UVC Controls (most o
 * b's contents: a normal binary format table with a header row and field rows after it :>
 <br/>
 
-And note that it's possible for either one to have a page break in it!  Like the "a" part being broken in Table 4-63.
+And note that it's possible for either one to have a page break in it!  Like the "a" part being broken in Table 4-25 or 4-63 or possibly others.
