@@ -6,7 +6,7 @@ In this process, the user selects the table in question with PDF Monkey, and sim
 
 Note that, unlike the indented syntax used in [[Basics Process]], [[Escaping]] must be used for all text here, not just the single-line text.  This is usually only a problem for multiline text since humans seem to rarely put double quotes in single-line cells for various reasons! But the Full Process can in fact be used for multiline text! It's just not very reliable (at the moment..that may change as software tools like PDF Monkey / Tabula improve, though!).  An example of the Full Process used for multiline text is our semanticization of Table 4-3 (see [[Escaping]] for a discussion of it)
 
-Here's a screenshot sequence!
+Here's a screenshot sequence of getting the Stage 0 of a Full Process!
 
 [https://raw.githubusercontent.com/PuppyPi/semanticization-usb-uvc/main/wiki-files/per-page/Full%20Process/Screenshot%20from%202022-05-03%2018-53-26.png 1st]
 
