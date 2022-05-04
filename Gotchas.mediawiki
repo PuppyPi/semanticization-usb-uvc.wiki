@@ -6,6 +6,7 @@ Some things you might not expect!
 ** You can always add blank lines between rows (in our file format syntax), so sometimes it's helpful to do that to ensure no rows got merged or split.
 ** Correcting a [[Typos vs Errors|typo]] (which should be simply noted and left to be corrected in [[Stages|Stage 3]], to preserve complete fidelity to the original source material)
 ** In a [[Basics Process]], page numbers for pages which are entirely multiline text (like p144 or p170) can easily be left out since they aren't in PDF Monkey footers in Stage 0!
+** In a [[Basics Process#Two-Table Basics|Two-Table Basics Process]], either the A part or the B part can have a page break, like Tables 4-25, 4-63, and possibly etc. (which, unusually, have a page break in the A part!)
 <br/>
 
 * Gotchas that are fine to leave to whoever does the 1→2 conversion (since the people who do the above can be less invested/techy/"domain experts"/etc. than this person, who is/are the curator at whom the buck stops for being responsible for ensuring Stage 2 and on are ''perfect'')
