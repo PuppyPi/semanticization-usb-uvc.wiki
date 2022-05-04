@@ -8,7 +8,7 @@ But they're extremely curt, relying on this wiki serves to explain them.
 * [https://github.com/PuppyPi/semanticization Semanticization Umbrella Project] — For things common to all semanticization efforts!
 * [https://github.com/PuppyPi/pdfmonkey PDF Monkey] — The primary tool used in this project!
 * [[Stages]] — The stages of semanticization used here (usually Stage 0, 1, and 2)
-* [[Formats]] — The formats used.
+* [[Format]] — The final output format used.
 * Processes — The processes used.  There are only two and a catchall:
 ** [[Full Process]]
 ** [[Basics Process]]
